@@ -57,7 +57,7 @@ If your logo is SVG, change the image path to `assets/logo.svg`.
 ## Contact details currently configured
 
 - WhatsApp: +91 93908 94695
-- Email: the.businessdesk@outlook.com
+- Email: inextdigital@outlook.com
 
 ## Notes
 
